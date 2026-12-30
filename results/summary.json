@@ -1,0 +1,15 @@
+{
+  "dataset": "GSE19804",
+  "platform": "GPL570",
+  "pairs": 60,
+  "samples": 120,
+  "probes_tested": 54675,
+  "untestable_probes_assigned_p_1": 0,
+  "fdr_alpha": 0.05,
+  "descriptive_abs_log2_difference": 1.0,
+  "fdr_significant_probes": 28467,
+  "fdr_significant_with_large_difference": 1960,
+  "higher_in_tumor_with_large_difference": 591,
+  "lower_in_tumor_with_large_difference": 1369,
+  "probes_without_single_gene_symbol": 11771
+}

@@ -1,0 +1,21 @@
+probe_id,mean_paired_log2_difference,p_value,bh_q_value,gene_title,gene_symbol,fdr_significant,large_descriptive_change
+215918_s_at,-2.5091,2.526707063e-28,1.381477087e-23,"spectrin beta, non-erythrocytic 1",SPTBN1,True,True
+217046_s_at,-3.462918667,6.281181608e-28,1.717118022e-23,advanced glycosylation end-product specific receptor,AGER,True,True
+206209_s_at,-3.869421167,4.110972475e-27,7.492247335e-23,carbonic anhydrase 4,CA4,True,True
+202524_s_at,-2.471313667,1.39657136e-26,1.908938478e-22,"sparc/osteonectin, cwcv and kazal-like domains proteoglycan (testican) 2",SPOCK2,True,True
+209469_at,-3.615811833,1.9850772e-26,2.170681919e-22,glycoprotein M6A,GPM6A,True,True
+1557729_at,-1.770033,3.116698672e-26,2.840091665e-22,G protein-coupled receptor kinase 5,GRK5,True,True
+239650_at,-3.105129,5.747382353e-26,4.073802451e-22,NCK associated protein 5,NCKAP5,True,True
+230469_at,-3.4138185,6.323752783e-26,4.073802451e-22,rhotekin 2,RTKN2,True,True
+206208_at,-2.5027335,6.705847655e-26,4.073802451e-22,carbonic anhydrase 4,CA4,True,True
+217771_at,2.069181667,1.328872664e-25,7.265611293e-22,golgi membrane protein 1,GOLM1,True,True
+209470_s_at,-4.198425167,2.065571271e-25,1.026682811e-21,glycoprotein M6A,GPM6A,True,True
+242324_x_at,-1.795762167,3.09929969e-25,1.403792226e-21,collagen and calcium binding EGF domains 1,CCBE1,True,True
+204396_s_at,-2.520725167,3.337777584e-25,1.403792226e-21,G protein-coupled receptor kinase 5,GRK5,True,True
+228540_at,-1.218801667,7.105729714e-25,2.702074339e-21,"QKI, KH domain containing RNA binding",QKI,True,True
+238062_at,-2.2897235,7.413098323e-25,2.702074339e-21,glycosylphosphatidylinositol anchored high density lipoprotein binding protein 1,GPIHBP1,True,True
+49111_at,-1.3245365,1.008892766e-24,3.364577075e-21,arrestin beta 1,ARRB1,True,True
+201004_at,0.9287583333,1.046141935e-24,3.364577075e-21,signal sequence receptor subunit 4,SSR4,True,False
+220027_s_at,-1.952290833,1.550074661e-24,4.708351782e-21,Ras interacting protein 1,RASIP1,True,True
+213715_s_at,-2.014355833,1.845501408e-24,5.31067313e-21,KN motif and ankyrin repeat domains 3,KANK3,True,True
+239942_at,-2.241473667,2.169949262e-24,5.675568203e-21,G protein subunit gamma 11,GNG11,True,True
